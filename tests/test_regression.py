@@ -1,5 +1,5 @@
 import numpy as np
-from regression import LinearRegression, RidgeRegression, LassoRegression, regression_metrics
+from real_estate_ml.regression import LinearRegression, RidgeRegression, LassoRegression, regression_metrics
 
 rng = np.random.default_rng(42)
 X = rng.normal(size=(250, 3))
